@@ -1,2 +1,0 @@
-username= Balaji R
-password= 12345
